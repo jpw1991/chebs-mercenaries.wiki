@@ -1,0 +1,24 @@
+# Welcome to the Cheb's Mercenaries wiki!
+
+Documentation for version 0.0.2.
+
+### Requirements
+
+Version | Requirements
+--- | ---
+`0.0.2 and above` | Jotunn 2.11.0, BepInEx 5.4.2100
+
+## Structures
+
+Image | Name
+--- | ---
+![](img/chebgonaz_mercenarychest_icon.png) | [Mercenary Chest](wiki/MercenaryChest)
+
+## Creatures
+
+Image | Name | Internal ID
+--- | --- | ---
+![](img/warrior.jpg) | [Warrior](wiki/Warrior) | `ChebGonaz_HumanWarrior`, `ChebGonaz_HumanWarriorTier2`, `ChebGonaz_HumanWarriorTier3`, `ChebGonaz_HumanWarriorTier4`
+![](img/archer.jpg) | [Archer](wiki/Archer) | `ChebGonaz_HumanArcher`, `ChebGonaz_HumanArcherTier2`, `ChebGonaz_HumanArcherTier3`
+![](img/miner.jpg) | [Miner](wiki/Miner) | `ChebGonaz_HumanMiner`
+![](img/woodcutter.jpg) | [Woodcutter](wiki/Woodcutter) | `ChebGonaz_HumanWoodcutter`
