@@ -1,6 +1,6 @@
 # Welcome to the Cheb's Mercenaries wiki!
 
-Documentation for version 0.0.2.
+Documentation for version 1.2.0.
 
 ### Requirements
 
@@ -22,3 +22,9 @@ Image | Name | Internal ID
 ![](img/archer.jpg) | [Archer](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanArcher`, `ChebGonaz_HumanArcherTier2`, `ChebGonaz_HumanArcherTier3`
 ![](img/miner.jpg) | [Miner](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanMiner`
 ![](img/woodcutter.jpg) | [Woodcutter](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanWoodcutter`
+
+## F.A.Q
+
+> How do I kill a mercenary?
+
+You can slaughter them with a butcher's knife.
