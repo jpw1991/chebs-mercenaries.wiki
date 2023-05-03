@@ -18,7 +18,7 @@ Image | Name
 
 Image | Name | Internal ID
 --- | --- | ---
-![](img/warrior.jpg) | [Warrior](wiki/Warrior) | `ChebGonaz_HumanWarrior`, `ChebGonaz_HumanWarriorTier2`, `ChebGonaz_HumanWarriorTier3`, `ChebGonaz_HumanWarriorTier4`
-![](img/archer.jpg) | [Archer](wiki/Archer) | `ChebGonaz_HumanArcher`, `ChebGonaz_HumanArcherTier2`, `ChebGonaz_HumanArcherTier3`
-![](img/miner.jpg) | [Miner](wiki/Miner) | `ChebGonaz_HumanMiner`
-![](img/woodcutter.jpg) | [Woodcutter](wiki/Woodcutter) | `ChebGonaz_HumanWoodcutter`
+![](img/warrior.jpg) | [Warrior](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanWarrior`, `ChebGonaz_HumanWarriorTier2`, `ChebGonaz_HumanWarriorTier3`, `ChebGonaz_HumanWarriorTier4`
+![](img/archer.jpg) | [Archer](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanArcher`, `ChebGonaz_HumanArcherTier2`, `ChebGonaz_HumanArcherTier3`
+![](img/miner.jpg) | [Miner](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanMiner`
+![](img/woodcutter.jpg) | [Woodcutter](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanWoodcutter`
