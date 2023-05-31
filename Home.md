@@ -23,6 +23,15 @@ Image | Name | Internal ID
 ![](img/miner.jpg) | [Miner](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanMiner`
 ![](img/woodcutter.jpg) | [Woodcutter](wiki/MercenaryChest#mercenaries-available) | `ChebGonaz_HumanWoodcutter`
 
+## Items
+
+Image | Name | Internal ID
+--- | --- | ---
+![](img/chebgonaz_axeofcommand_icon.png) | [Axe of Command](wiki/WeaponOfCommand) | `ChebGonaz_AxeOfCommand`
+![](img/chebgonaz_maceofcommand_icon.png) | [Mace of Command](wiki/WeaponOfCommand) | `ChebGonaz_MaceOfCommand`
+![](img/chebgonaz_swordofcommand_icon.png) | [Sword of Command](wiki/WeaponOfCommand) | `ChebGonaz_SwordOfCommand`
+
+
 ## F.A.Q
 
 > How do I kill a mercenary?
