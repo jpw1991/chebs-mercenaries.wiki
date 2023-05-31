@@ -11,3 +11,16 @@ State | Description
 # Worker Minions (Woodcutter, Miner)
 
 These minions will follow you like any other minion will but when in **Roam** mode their worker AI will kick in which causes them to look for and harvest nearby resources.
+
+# Weapons of Command
+
+**Turn keyhints on so you can see the commands properly.**
+
+All controls are configurable via config. By default:
+
+Key(s) | Effect | Description
+--- | --- | ---
+`F` | **Follow** | Nearby minions will follow (configurable range).
+`T` | **Wait** | Following minions will wait.
+`Shift+T` | **Roam** | Following minions will roam.
+`G` | **Teleport** | Following minions teleport to you.
