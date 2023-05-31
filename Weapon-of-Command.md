@@ -13,4 +13,4 @@ Image | Name | Made at | Internal Name
 
 ## Controls
 
-Please see [Controls and States](wiki/States-and-AI).
+Please see [Controls and States](States-and-AI).
