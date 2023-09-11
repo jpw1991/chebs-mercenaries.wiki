@@ -13,6 +13,7 @@
 | Setting | Description | Type | Default Value |
 | ------- | ----------- | ---- | ------------- |
 | `RadeonFriendly` | ONLY set this to true if you have graphical issues with the mod. It will disable all particle effects for the mod's prefabs which seem to give users with Radeon cards trouble for unknown reasons. If you have problems with lag it might also help to switchthis setting on. | `Setting type: Boolean` | `Default value: false` |
+| `HeavyLogging` | Turn this on for debugging. Lots of things will get logged. | `Setting type: Boolean` | `Default value: false` |
 
 ## HumanMiner (Server Synced)
 
@@ -24,6 +25,10 @@
 | `RockInternalIDsList` | The types of rock the miner will attempt to mine. Internal IDs only. | `Setting type: String` | `Default value: rock1_mistlands,rock1_mountain,rock1_mountain_frac,rock2_heath,rock2_heath_frac,rock2_mountain,rock2_mountain_frac,Rock_3,Rock_3_frac,rock3_mountain,rock3_mountain_frac,rock3_silver,rock3_silver_frac,Rock_4,Rock_4_plains,rock4_coast,rock4_coast_frac,rock4_copper,rock4_copper_frac,rock4_forest,rock4_forest_frac,rock4_heath,rock4_heath_frac,Rock_7,Rock_destructible,rock_mistlands1,rock_mistlands1_frac,rock_mistlands2,RockDolmen_1,RockDolmen_2,RockDolmen_3,silvervein,silvervein_frac,MineRock_Tin,MineRock_Obsidian` |
 | `ItemsCost` | The items that are consumed when creating a minion. Please use a comma-delimited list of prefab names with a : and integer for amount. Alternative items can be specified with a | eg. Wood|Coal:5 to mean wood and/or coal. [Synced with Server] | `Setting type: String` | `Default value: CookedMeat|Coins:5,HardAntler:1` |
 | `Health` | How much health the mercenary has. | `Setting type: Single` | `Default value: 50` |
+| `ToolDamage` | Damage dealt by the worker's tool to stuff it's harvesting. | `Setting type: Single` | `Default value: 6` |
+| `ToolTier` | Worker's tool tier (determines what stuff it can mine/harvest). | `Setting type: Int16` | `Default value: 2` |
+| `ChatInterval` | The delay, in seconds, between worker updates. Set to 0 for no chatting. | `Setting type: Single` | `Default value: 6` |
+| `ChatDistance` | How close a player must be for the worker to speak. | `Setting type: Single` | `Default value: 6` |
 
 ## HumanMinion (Client)
 
@@ -54,6 +59,10 @@
 | `RoamRange` | How far it will randomly run to in search of wood. | `Setting type: Single` | `Default value: 50` |
 | `ItemsCost` | The items that are consumed when creating a minion. Please use a comma-delimited list of prefab names with a : and integer for amount. Alternative items can be specified with a | eg. Wood|Coal:5 to mean wood and/or coal. [Synced with Server] | `Setting type: String` | `Default value: CookedMeat|Coins:5,Flint:1` |
 | `Health` | How much health the mercenary has. | `Setting type: Single` | `Default value: 50` |
+| `ToolDamage` | Damage dealt by the worker's tool to stuff it's harvesting. | `Setting type: Single` | `Default value: 6` |
+| `ToolTier` | Worker's tool tier (determines what stuff it can mine/harvest). | `Setting type: Int16` | `Default value: 2` |
+| `ChatInterval` | The delay, in seconds, between worker updates. Set to 0 for no chatting. | `Setting type: Single` | `Default value: 6` |
+| `ChatDistance` | How close a player must be for the worker to speak. | `Setting type: Single` | `Default value: 6` |
 
 ## MaceOfCommand (Server Synced)
 
